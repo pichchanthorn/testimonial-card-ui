@@ -3,46 +3,60 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Professional Testimonial Card</title>
+  <title>Tech Testimonial Card</title>
   <link rel="stylesheet" href="style.css">
 </head>
 
 <!--
-  Project: Testimonial Card UI
+  Project: Tech Testimonial Card UI
   Author: Chanthorn
-  Purpose: Portfolio & UI Practice
+  Purpose: Portfolio / Frontend Practice
 -->
 
 <body>
 
-  <main class="page">
+  <main class="app">
 
-    <article class="testimonial-card">
+    <section class="testimonial-card glass">
 
       <img
         src="https://i.pravatar.cc/150?img=32"
-        alt="Client Avatar"
+        alt="User Avatar"
         class="avatar"
       >
 
-      <p class="testimonial-text">
-        “Using this product helped our team work faster and smarter.
-        The interface is clean, reliable, and thoughtfully designed.”
+      <span class="badge">Verified Tech User</span>
+
+      <!-- English -->
+      <p class="quote" data-lang="en">
+        “This platform delivers a seamless experience with a modern,
+        reliable, and intuitive interface.”
       </p>
 
-      <div class="client-info">
-        <h3 class="client-name">Alex Morgan</h3>
-        <p class="client-role">Product Manager</p>
+      <!-- Khmer -->
+      <p class="quote hidden" data-lang="km">
+        “វេទិកានេះផ្តល់បទពិសោធន៍រលូន មានភាពទំនើប អាចទុកចិត្តបាន
+        និងងាយស្រួលប្រើប្រាស់។”
+      </p>
+
+      <div class="user">
+        <h3>Chanthorn</h3>
+        <span>Frontend Developer</span>
       </div>
 
-    </article>
+      <div class="actions">
+        <button id="langBtn">Switch Language</button>
+        <button id="themeBtn">Toggle Theme</button>
+      </div>
 
-    <!-- Credit / Ownership -->
-    <footer class="project-credit">
-      Built by <strong>Chanthorn</strong> · HTML & CSS UI Component
+    </section>
+
+    <footer class="credit">
+      Built by <strong>Chanthorn</strong> · Tech UI Component
     </footer>
 
   </main>
 
+  <script src="script.js"></script>
 </body>
 </html>

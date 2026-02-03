@@ -1,29 +1,67 @@
 # Testimonial Card UI
 
-A clean and professional testimonial card component built using HTML and CSS.
+A modern, professional testimonial card UI component designed for
+SaaS, startup, and portfolio websites.
+
+---
 
 ## Overview
-This project demonstrates how to build a simple, modern UI component
-commonly used on SaaS and startup websites.
 
-The focus is on layout structure, spacing, typography, and clarity.
+This project showcases a clean and technology-inspired testimonial card
+built with a strong focus on:
 
-## Features
+- UI structure and visual hierarchy  
+- Spacing, alignment, and typography  
+- Modern frontend best practices  
+
+The component is designed to be minimal, reusable, and suitable for
+real-world product or portfolio use.
+
+---
+
+## Key Features
+
 - Centered testimonial card layout
-- Clean and readable typography
-- Circular avatar presentation
-- Proper spacing and alignment
-- Portfolio-ready UI component
+- Dark / Light theme support
+- Language toggle (English / Khmer)
+- Glassmorphism-inspired design
+- Smooth micro-interactions and animations
+- Circular avatar with accent styling
+- Clean, readable, and accessible typography
+
+---
 
 ## Technologies Used
-- HTML5
-- CSS3
+
+- **HTML5** – Semantic structure
+- **CSS3** – Modern styling, animations, and theming
+- **JavaScript (Vanilla)** – UI interactions and state handling
+
+---
+
+## Use Cases
+
+- SaaS or startup landing pages
+- Personal portfolio projects
+- UI component libraries
+- Frontend practice and experimentation
+
+---
 
 ## Author
-**Chanthorn**  
-IT Student & Frontend UI Enthusiast  
 
-This project is created for learning, practice, and portfolio purposes.
+**Chanthorn**  
+IT Student & Frontend Developer  
+
+Focused on building clean, modern UI components and improving
+frontend engineering skills through practical projects.
+
+---
 
 ## Preview
-![Preview](preview.png)
+
+### Dark Theme
+![Dark Preview](preview1.png)
+
+### Light Theme
+![Light Preview](preview2.png)
